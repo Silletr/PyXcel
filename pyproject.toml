@@ -1,0 +1,19 @@
+[project]
+name = "pyxcel"
+version = "0.1.0"
+description = "Excel but for normal humans"
+authors = [{ name = "Silletr", email = "silletrMain@gmail.com" }]
+license = { text = "It's open source babe" }
+requires-python = ">=3.12"
+dependencies = [
+  "flet (>=0.86.5,<0.87.0)",
+  "fastapi (>=0.141.1,<0.142.0)",
+  "cryptography (>=50.0.0,<51.0.0)",
+  "sqlalchemy (>=2.0.52,<3.0.0)",
+  "psycopg[binary] (>=3.3.4,<4.0.0)",
+]
+package_mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
